@@ -1,15 +1,21 @@
 # Gromp 3D Model
 
-A 3D modelling project created with Autodesk Maya.
+A 3D asset modelling project created with Autodesk Maya.
 
-## Overview
+## Focus
 
-A portfolio project focused on 3D modelling and digital asset creation.
+- polygonal 3D modelling
+- asset topology and scene organization
+- digital content creation workflow
 
-## Technology
+## Tooling
 
 - Autodesk Maya
 
 ## Status
 
-Completed portfolio / educational project. Original project assets are preserved unchanged.
+Completed portfolio / educational project. Original assets are preserved unchanged.
+
+## Portfolio Context
+
+This repository represents the 3D-content side of the author's project history and is intentionally kept separate from the software-engineering portfolio.
